@@ -29,7 +29,15 @@ Other Nanostring tutorial
 
 Nanostring tutorial 
 1.spatial 101 seminar ---  https://event.on24.com/eventRegistration/console/apollox/mainEvent?&eventid=4260993&sessionid=1&username=&partnerref=&format=fhvideo1&mobile=&flashsupportedmobiledevice=&helpcenter=&key=D82D7DB1422E12DAE5FE1AE56AEAC308&newConsole=true&nxChe=true&newTabCon=true&consoleEarEventConsole=false&text_language_id=en&playerwidth=748&playerheight=526&eventuserid=622809703&contenttype=A&mediametricsessionid=533709141&mediametricid=6005500&usercd=622809703&mode=launch
-2. nano hub for scripts: https://nanostring.com/products/geomx-digital-spatial-profiler/geoscript-hub/
+2. geoscript hub for scripts: https://nanostring.com/products/geomx-digital-spatial-profiler/geoscript-hub/
 3. nano data center: https://nanostring.com/products/geomx-digital-spatial-profiler/geomx-data-center/
 4. geomxtools from bioconductor: https://bioconductor.org/packages/release/bioc/html/GeomxTools.html
+5. geomx work flow: https://www.bioconductor.org/packages/release/workflows/html/GeoMxWorkflows.html
+6. cell 2021 paper for covid 2 :https://www.sciencedirect.com/science/article/pii/S0092867421012824?via%3Dihub 
+7. spatial omics overlay : https://github.com/Nanostring-Biostats/SpatialOmicsOverlay
+8. AtoMX cloud: https://nanostring.com/products/atomx-spatial-informatics-platform/atomx-sip-overview/
+9. InsituType: https://github.com/Nanostring-Biostats/InSituType
+10. geoMX DSP: https://nanostring.com/products/geomx-digital-spatial-profiler/geomx-dsp-overview/
+
+
 
